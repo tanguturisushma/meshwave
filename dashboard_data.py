@@ -52,3 +52,9 @@ network = {
     "Peer-3": ["Peer-1"],
     "Peer-4": ["Peer-2"]
 }
+security_status = {
+    "Peer-1": "Secure",
+    "Peer-2": "Secure",
+    "Peer-3": "Secure",
+    "Peer-4": "Not Connected"
+}
